@@ -2,8 +2,8 @@ import { defineConfig } from "vitepress";
 
 export default defineConfig({
     // 网站基本信息
-    base: "/Lo_Blog/",
-    title: "Lo_Blog",
+    base: "/lo-blog/",
+    title: "lo-blog",
     description: "AI学习笔记",
 
     // 中文设置
@@ -34,12 +34,12 @@ export default defineConfig({
 
         // GitHub 仓库链接
         socialLinks: [
-            { icon: "github", link: "https://github.com/ykljl/Lo_Blog" },
+            { icon: "github", link: "https://github.com/ykljl/lo-blog" },
         ],
 
         // 编辑页面链接
         editLink: {
-            pattern: "https://github.com/ykljl/Lo_Blog/edit/main/docs/:path",
+            pattern: "https://github.com/ykljl/lo-blog/edit/main/docs/:path",
             text: "在 GitHub 上编辑此页面",
         },
     },

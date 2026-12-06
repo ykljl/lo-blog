@@ -3,7 +3,7 @@
 layout: home
 
 hero:
-  name: "Lo_Blog"
+  name: "lo-blog"
   text: "AI学习笔记"
   tagline: My great project tagline
   actions:
