@@ -6,6 +6,8 @@ description: 分流检测软件的 Windows EXE 和安卓 APK 下载、使用方�
 
 一键检测不同网站的网络出口，看看分流规则有没有按预期生效。也能查看 DNS、IP 纯净度，以及 TikTok、社媒运营和 AI 应用的出口质量参考。
 
+[查看淘宝、Google 搜索、ChatGPT 和 Claude 的实测对照](../notes/network-routing#一次四站实测)
+
 ## 下载正式版
 
 当前正式版为 **v1.1.3**。
