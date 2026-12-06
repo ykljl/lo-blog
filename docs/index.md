@@ -1,25 +1,11 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
-layout: home
-
-hero:
-  name: "lo-blog"
-  text: "AI学习笔记"
-  tagline: My great project tagline
-  actions:
-    - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
-
-features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+layout: page
+title: 首页
+description: 用开源工具解决实际问题，记录 AI 学习与网络验证方法。
 ---
 
+<script setup>
+import BlogHome from "./.vitepress/theme/BlogHome.vue";
+</script>
+
+<BlogHome />
